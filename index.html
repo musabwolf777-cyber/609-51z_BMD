@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexcent</title>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="scss/style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+  <header class="header">
+    <div class="container header__container">
+      <!-- Логотип -->
+      <a href="#" class="header__logo">
+        <img src="img/logo.svg" alt="Nexcent Logo" class="header__logo-img">
+      </a>
+
+      <!-- Навигационное меню -->
+      <nav class="header__nav">
+        <ul class="header__list">
+          <li class="header__item"><a href="#" class="header__link">Home</a></li>
+          <li class="header__item"><a href="#" class="header__link">Service</a></li>
+          <li class="header__item"><a href="#" class="header__link">Feature</a></li>
+          <li class="header__item"><a href="#" class="header__link">Product</a></li>
+          <li class="header__item"><a href="#" class="header__link">Testimonial</a></li>
+          <li class="header__item"><a href="#" class="header__link">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <!-- Кнопки входа и регистрации -->
+      <div class="header__actions">
+        <a href="#" class="button button_light">Login</a>
+        <a href="#" class="button button_green">Sign up</a>
+      </div>
+
+      <!-- Кнопка бургер-меню для мобильных устройств -->
+      <button class="header__burger" aria-label="Открыть меню">
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+    </div>
+  </header>
+  <main class="main">
+    <!-- Главный экран (Promo) -->
+    <section class="promo">
+      <div class="container promo__container">
+        <div class="promo__content">
+          <h1 class="promo__title">
+            Lessons and insights <span class="promo__title-accent">from 8 years</span>
+          </h1>
+          <p class="promo__text">
+            Where to grow your business as a photographer: site or social media?
+          </p>
+          <a href="#" class="button button_green">Register</a>
+        </div>
+
+        <div class="promo__image-box">
+          <img src="img/promo-illustration.svg" alt="Illustration" class="promo__img">
+        </div>
+      </div>
+
+      <!-- Точки слайдера внизу секции -->
+      <div class="promo__dots">
+        <span class="promo__dot promo__dot_active"></span>
+        <span class="promo__dot"></span>
+        <span class="promo__dot"></span>
+      </div>
+    </section>
+
+    <!-- Блок клиентов (Clients) -->
+    <section class="clients">
+      <div class="container">
+        <h2 class="clients__title">Our Clients</h2>
+        <p class="clients__subtitle">
+          We have been working with some Fortune 500+ clients
+        </p>
+
+        <div class="clients__list">
+          <img src="img/client-1.svg" alt="Client 1" class="clients__logo">
+          <img src="img/client-2.svg" alt="Client 2" class="clients__logo">
+          <img src="img/client-3.svg" alt="Client 3" class="clients__logo">
+          <img src="img/client-4.svg" alt="Client 4" class="clients__logo">
+          <img src="img/client-5.svg" alt="Client 5" class="clients__logo">
+          <img src="img/client-6.svg" alt="Client 6" class="clients__logo">
+        </div>
+      </div>
+    </section>
+     <!-- Блок карточек сообщества (Community) -->
+    <section class="community">
+      <div class="container">
+        <h2 class="community__title">
+          Manage your entire community in a single system
+        </h2>
+        <p class="community__subtitle">Who is Nextcent suitable for?</p>
+
+        <div class="community__cards">
+          <!-- Карточка 1 -->
+          <div class="community__card">
+            <img src="img/icon-1.svg" alt="Membership" class="community__card-icon">
+            <h3 class="community__card-title">Membership Organisations</h3>
+            <p class="community__card-text">
+              Our membership management software provides full automation of membership renewals and payments
+            </p>
+          </div>
+
+          <!-- Карточка 2 -->
+          <div class="community__card">
+            <img src="img/icon-2.svg" alt="Associations" class="community__card-icon">
+            <h3 class="community__card-title">National Associations</h3>
+            <p class="community__card-text">
+              Our membership management software provides full automation of membership renewals and payments
+            </p>
+          </div>
+
+          <!-- Карточка 3 -->
+          <div class="community__card">
+            <img src="img/icon-3.svg" alt="Clubs" class="community__card-icon">
+            <h3 class="community__card-title">Clubs And Groups</h3>
+            <p class="community__card-text">
+              Our membership management software provides full automation of membership renewals and payments
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал сайта (Footer) -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <!-- Колонка 1: Логотип и соцсети -->
+      <div class="footer__info">
+        <a href="#" class="footer__logo">
+          <img src="img/logo-white.svg" alt="Nexcent">
+        </a>
+        <p class="footer__copyright">
+          Copyright © 2020 Nexcent ltd.<br>All rights reserved
+        </p>
+        <div class="footer__socials">
+          <a href="#" class="footer__social-link"><img src="img/social-1.svg" alt="Instagram"></a>
+          <a href="#" class="footer__social-link"><img src="img/social-2.svg" alt="Dribbble"></a>
+          <a href="#" class="footer__social-link"><img src="img/social-3.svg" alt="Twitter"></a>
+          <a href="#" class="footer__social-link"><img src="img/social-4.svg" alt="YouTube"></a>
+        </div>
+      </div>
+
+      <!-- Колонки меню и подписки -->
+      <div class="footer__links">
+        <div class="footer__col">
+          <h4 class="footer__col-title">Company</h4>
+          <ul class="footer__list">
+            <li class="footer__item"><a href="#" class="footer__link">About us</a></li>
+            <li class="footer__item"><a href="#" class="footer__link">Blog</a></li>
+            <li class="footer__item"><a href="#" class="footer__link">Contact us</a></li>
+            <li class="footer__item"><a href="#" class="footer__link">Pricing</a></li>
+            <li class="footer__item"><a href="#" class="footer__link">Testimonials</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__col-title">Support</h4>
+          <ul class="footer__list">
+            <li class="footer__item"><a href="#" class="footer__link">Help center</a></li>
+            <li class="footer__item"><a href="#" class="footer__link">Terms of service</a></li>
+            <li class="footer__item"><a href="#" class="footer__link">Legal</a></li>
+            <li class="footer__item"><a href="#" class="footer__link">Privacy policy</a></li>
+            <li class="footer__item"><a href="#" class="footer__link">Status</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col footer__col_subscribe">
+          <h4 class="footer__col-title">Stay up to date</h4>
+          <form class="footer__form">
+            <input type="email" class="footer__input" placeholder="Your email address">
+            <button type="submit" class="footer__submit" aria-label="Отправить">
+              <img src="img/send.svg" alt="Send">
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+
